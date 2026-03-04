@@ -1,0 +1,15 @@
+LICENSE
+README.md
+pyproject.toml
+gitwise/__init__.py
+gitwise/cli.py
+gitwise/config.py
+gitwise/git.py
+gitwise/llm.py
+gitwise.egg-info/PKG-INFO
+gitwise.egg-info/SOURCES.txt
+gitwise.egg-info/dependency_links.txt
+gitwise.egg-info/entry_points.txt
+gitwise.egg-info/requires.txt
+gitwise.egg-info/top_level.txt
+tests/test_config.py

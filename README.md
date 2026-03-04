@@ -41,8 +41,16 @@ $ gitwise
 
 ## 📦 Installation
 
+**From PyPI (Coming Soon):**
 ```bash
 pip install gitwise
+```
+
+**From Source (Current):**
+```bash
+git clone https://github.com/Likhith-D-K/Gitwise-AI-powered-commit-messages.git
+cd Gitwise-AI-powered-commit-messages
+pip install -e .
 ```
 
 Then set your API key:
@@ -127,8 +135,8 @@ gitwise --provider ollama
 - [x] Basic commit message generation
 - [x] Multiple commit styles
 - [x] OpenAI + Anthropic support
-- [ ] Ollama / local LLM support
-- [ ] `pre-commit` hook integration
+- [x] Ollama / local LLM support
+- [x] `pre-commit` hook integration
 - [ ] VS Code extension
 - [ ] GitHub Actions bot
 

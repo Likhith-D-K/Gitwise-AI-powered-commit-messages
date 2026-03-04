@@ -1,0 +1,6 @@
+- id: gitwise
+  name: gitwise
+  description: AI-powered commit messages
+  entry: gitwise
+  language: python
+  stages: [prepare-commit-msg]
